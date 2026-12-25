@@ -1,2 +1,3 @@
-# seddikibnkhaldoun.github.io-
-Portfolio of Seddik Ibn Khaldoun — International Studies, diplomacy and communication
+# Seddik Ibn Khaldoun — Portfolio
+
+Personal portfolio website in English, French and Arabic: https://seddikibnkhaldoun.github.io/
